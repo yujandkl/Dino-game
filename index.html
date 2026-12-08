@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Home Menu -->
+    <div id="homeMenu" class="menu">
+        <h1>Welcome to the Game</h1>
+        <button onclick="startGame()">Play</button>
+        <button onclick="showShop()">Shop</button>
+    </div>
+
+    <!-- Retry Menu -->
+    <div id="retryMenu" class="menu">
+        <h1>Game Over</h1>
+        <p id="finalScore"></p>
+        <p id="coinsEarned"></p>
+        <p id="highScore"></p>
+        <button onclick="startGame()">Retry</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+
+    <div id="shopMenu" class="menu">
+        <div id="coinContainer">Coins: <span id="coinDisplay">0</span></div>
+        <h1>Shop</h1>
+        <div class="shopItem">
+            <h3>Coin Multiplier</h3>
+            <p>Increase coin multiplier by 0.1</p>
+            <p>Price: <span id="coinMultiplierPrice">400</span> coins</p>
+            <button onclick="buyItem('coinMultiplier')">Buy</button>
+        </div>
+        <div class="shopItem">
+            <h3>Second Life</h3>
+            <p>Grants a second chance to continue after a collision.</p>
+            <p>Price: 800 coins</p>
+            <button id="secondLifeButton" onclick="buyItem('secondLife')">Buy</button>
+        </div>
+        <button onclick="goHome()">Back to Home</button>
+    </div>
+    
+
+    <!-- Game Canvas -->
+    <canvas id="canvas" width="800" height="400" class="hidden"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

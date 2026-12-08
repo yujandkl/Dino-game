@@ -1,0 +1,155 @@
+/* General body styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Center alignment for menus */
+.menu {
+    text-align: center;
+    display: none;
+}
+
+#homeMenu {
+    display: block; /* Default menu */
+}
+
+/* Buttons styling */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Shop menu styling */
+#shopMenu {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    position: relative;
+    overflow-y: auto;
+    height: 70vh;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+#shopMenu h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: yellow;
+}
+
+/* Coin display styling */
+#coinContainer {
+    background-color: #444;
+    padding: 10px;
+    border-radius: 5px;
+    color: yellow;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Shop items styling */
+.shopItem {
+    background-color: #444;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 10px 0;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.shopItem h3 {
+    font-size: 1.5em;
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+/* Canvas styling */
+canvas {
+    display: block;
+    margin: 0 auto;
+    background-color: #444;
+    border: 2px solid white;
+}
+
+/* Retry menu */
+#retryMenu {
+    text-align: center;
+    display: none;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 400px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+#retryMenu h1 {
+    color: red;
+    margin-bottom: 20px;
+}
+
+/* Utility classes */
+.hidden {
+    display: none;
+}
+/* Responsive Design for Mobile */
+@media screen and (max-width: 768px) {
+    canvas {
+        max-width: 100%;
+        max-height: 40%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    button {
+        font-size: 0.9rem;
+    }
+
+    #homeMenu,
+    #shopMenu {
+        padding: 10px;
+    }
+
+    .shop-item {
+        padding: 10px;
+    }
+
+    .shop-item h3 {
+        font-size: 1.2rem;
+    }
+
+    #coinsDisplay {
+        font-size: 1rem;
+    }
+}
